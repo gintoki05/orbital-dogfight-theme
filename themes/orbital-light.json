@@ -1,0 +1,62 @@
+{
+  "id": "orbital-light",
+  "label": "Orbital Dogfight",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3EFE7",
+    "foreground": "#24292B",
+    "primary": "#2F6E72",
+    "primaryForeground": "#FAF7F1",
+    "codeForeground": "#235357",
+    "sidebar": "#EAE4D9",
+    "card": "#FAF7F1",
+    "homeGlow": "#D49B9E28",
+    "border": "#24292B1A",
+    "cardBorder": "#24292B14",
+    "link": "#29646B",
+    "success": "#2D6A4F",
+    "warning": "#8A5A1A",
+    "error": "#A33D46",
+    "sidebarStrong": "#DFD8CA",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#24292B30",
+    "cardBorderStrong": "#24292B26"
+  },
+  "syntax": {
+    "comment": "#636E70",
+    "punctuation": "#545E60",
+    "property": "#2D6268",
+    "deleted": "#A33D46",
+    "inserted": "#2D6A4F",
+    "tag": "#2F6E72",
+    "constant": "#7D4258",
+    "number": "#8A5220",
+    "string": "#2E6248",
+    "attrName": "#6E5824",
+    "builtin": "#29646B",
+    "operator": "#545E60",
+    "variable": "#24292B",
+    "attrValue": "#2E6248",
+    "keyword": "#8F384A",
+    "function": "#255C63",
+    "className": "#4A5C38",
+    "regex": "#8A4A3A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chatColumn": {
+      "src": "assets/column-light.svg",
+      "rendering": "auto",
+      "opacity": 0.77
+    }
+  }
+}

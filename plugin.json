@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "orbital-dogfight",
+  "displayName": "Orbital Dogfight",
+  "version": "1.0.0",
+  "description": "Atmospheric outer space theme with animated Gundam dogfight SVG wallpapers across Moonlit Orbit (Dark), Sunlit Stratosphere (Light), and Orbital Dusk presets.",
+  "keywords": [
+    "theme",
+    "gundam",
+    "mecha",
+    "space",
+    "dogfight",
+    "dark",
+    "light",
+    "animated"
+  ],
+  "suggestedPrompts": [
+    "Open Orbital Dogfight so I can apply the paired Dark and Light presets",
+    "Switch to Orbital Dusk for golden-hour orbital contrast",
+    "Adjust the Gundam dogfight speed or opacity in Orbital Dogfight"
+  ]
+}
